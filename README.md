@@ -1,28 +1,30 @@
 # Mutua Eli
 
-I build models for water, climate and natural hazards, from rainfall-runoff and climate projections to debris-flow runout, and I test them against observations.
+**Hydrology, climate and natural-hazard modelling**
 
-## Flagship projects
+I develop reproducible models for water, climate and natural hazards, from streamflow prediction and climate projections to debris-flow runout, and evaluate them against observations and published benchmarks.
+
+## Selected projects
 
 ### Climate and hydrology
 
-**[Climate projections for Nairobi](https://github.com/Eli-M-tech/nairobi-cordex-climate-projection)** · R
+**[Climate Projections for Nairobi to 2100](https://github.com/Eli-M-tech/nairobi-cordex-climate-projection)** · R
 Rainfall, heat, extremes and drought at Nairobi's JKIA airport to 2100, from two CORDEX-Africa models with bias correction. The full analysis reruns in about a minute and is checked against the published tables.
 
-**[Regional LSTM for streamflow](https://github.com/Eli-M-tech/RNN)** · Python, TensorFlow
-One neural network trained on German CAMELS-DE catchments, tested on 492 of them and applied to 10 treated as ungauged. Median NSE is 0.60, compared openly with stronger published benchmarks.
+**[Regional LSTM for Streamflow Prediction](https://github.com/Eli-M-tech/RNN)** · Python, TensorFlow
+A single neural network trained on German CAMELS-DE catchments, evaluated on 492 and applied to 10 treated as ungauged. Median NSE is 0.60, against 0.75 (HBV) and 0.86 (LSTM) for the published benchmarks.
 
 ### Natural hazards
 
-**[Debris-flow runout at La Guingueta](https://github.com/Eli-M-tech/la-guingueta-debris-flow-runout)** · Python, NumPy, SciPy
+**[Debris-Flow Runout Model: La Guingueta](https://github.com/Eli-M-tech/la-guingueta-debris-flow-runout)** · Python, NumPy, SciPy
 A two-parameter runout model rebuilt from an Excel workbook and tested against it value by value. It shows that one observed runout cannot fix both parameters.
 
 ### Decision support
 
-**[MCDM dashboard](https://github.com/Eli-M-tech/mcdm-streamlit-dashboard-Mutua)** · Python, Streamlit
+**[Multi-Criteria Decision-Making Dashboard](https://github.com/Eli-M-tech/mcdm-streamlit-dashboard-Mutua)** · Python, Streamlit
 Ranks project alternatives with TOPSIS, SAW, MABAC and ARAS side by side.
 
-## Tools I use
+## Technical skills
 
 | | |
 |---|---|
