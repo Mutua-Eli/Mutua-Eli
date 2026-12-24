@@ -12,7 +12,7 @@ I develop reproducible models for water, climate and natural hazards, from strea
 Rainfall, heat, extremes and drought at Nairobi's JKIA airport to 2100, from two CORDEX-Africa models with bias correction. The full analysis reruns in about a minute and is checked against the published tables.
 
 **[Regional LSTM for Streamflow Prediction](https://github.com/Eli-M-tech/Camels-De_Regional-LSTM)** · Python, TensorFlow
-A single neural network trained on German CAMELS-DE catchments, evaluated on 492 and on 10 more left out of training. Median NSE is 0.60, against 0.75 (HBV) and 0.86 (LSTM) for the published benchmarks, and 0.55 in the catchments left out.
+A single neural network trained on German CAMELS-DE catchments, evaluated on 492 and on 10 more left out of training. Median NSE is 0.60, against 0.75 (HBV) and 0.86 (LSTM) for the published benchmarks, and 0.54 in the catchments left out.
 
 ### Natural hazards
 
