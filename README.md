@@ -2,7 +2,7 @@
 
 **Hydro-Climatic modelling**
 
-I develop reproducible models for water, climate and natural hazards, from streamflow prediction and climate projections to debris-flow runout, and evaluate them against observations and published benchmarks.
+I develop reproducible models for water, climate and natural hazards, from streamflow prediction to climate projections.
 
 ## Selected projects
 
