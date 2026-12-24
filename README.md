@@ -1,6 +1,6 @@
 # Mutua Eli
 
-**Hydrology, climate and natural-hazard modelling**
+**Hydro-Climatic modelling**
 
 I develop reproducible models for water, climate and natural hazards, from streamflow prediction and climate projections to debris-flow runout, and evaluate them against observations and published benchmarks.
 
